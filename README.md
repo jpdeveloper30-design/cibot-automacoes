@@ -12,11 +12,12 @@ Chatbot de atendimento no WhatsApp para a Center Info Computadores e a Fênix Co
 - Respostas com inteligência artificial
 - Encaminhamento para atendimento humano quando necessário
 
-### Projeto 2 — Documentos no Drive (Carol)
+### Projeto 2 — Demonstrativo GM Despachante Imobiliário
 
-Automação para organizar e localizar documentos no Google Drive, facilitando o acesso rápido a arquivos da rotina de trabalho.
+Demonstrativo de site com atendente virtual simulada, criado para a GM Despachante Imobiliário, mostrando como a automação organiza documentos por cliente e agiliza a localização de arquivos da rotina de trabalho.
 
-- Organização de documentos no Google Drive
+- Site demonstrativo com atendente virtual simulada
+- Organização de documentos por cliente
 - Busca e recuperação rápida de arquivos
 - Fluxo automatizado de ponta a ponta
 
@@ -30,7 +31,7 @@ Automação para organizar e localizar documentos no Google Drive, facilitando o
 
 ## Segurança
 
-Este repositório é apenas de apresentação: não contém chaves, tokens, senhas ou números de telefone.
+Este repositório é apenas de apresentação: não contém código dos fluxos, chaves, tokens, senhas, números de telefone ou dados de clientes. Fluxos, chaves e dados ficam em ambiente privado.
 
 ## Contato
 
